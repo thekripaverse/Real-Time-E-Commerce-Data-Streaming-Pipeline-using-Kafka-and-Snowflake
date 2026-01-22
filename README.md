@@ -109,5 +109,3 @@ kafka-snowflake-realtime/
 
 ## Disclaimer
 This project is intended for educational and demonstration purposes.
-```
-
